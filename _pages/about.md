@@ -9,7 +9,7 @@ redirect_from:
 
 ## About Me
 
-I am a first-year PhD candidate at the HKUST NLP Group, Hong Kong University of Science and Technology. I graduated from Shanghai Jiao Tong University (SJTU) in June 2024. My research focuses on natural language processing and machine learning.
+I am a first-year PhD candidate at the HKUST NLP Group (led by Professor Junxian He), Hong Kong University of Science and Technology. I graduated from Shanghai Jiao Tong University (SJTU) in June 2024. My research focuses on natural language processing and machine learning.
 
 ## Research Interests
 
@@ -19,7 +19,7 @@ I am a first-year PhD candidate at the HKUST NLP Group, Hong Kong University of 
 
 ## Academic Background
 
-- **Ph.D. in Computer Science**, Hong Kong University of Science and Technology (2024-Present), HKUST NLP Group; supervisor: Professor Junxian He
+- **Ph.D. in Computer Science**, Hong Kong University of Science and Technology (2024-Present), HKUST NLP Group; supervisor: Professor Junxian He (who also advised me during my undergraduate studies at SJTU)
 - **B.Eng.**, Shanghai Jiao Tong University (2020-2024)
 
 ## Research Experience
